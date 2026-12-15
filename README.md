@@ -26,7 +26,7 @@ AI is a tool I add on top of solid full-stack engineering, not a replacement for
 
 - **AI for the SDLC:** agent skills, autopilots and developer tooling.
 - **ACP:** my own local control plane for coding agents, written in Go. It routes tasks between Claude and Gemini, records every run in a SQLite ledger, runs workers in tmux, ships a terminal UI, and installs the hooks and skills agents need. *(Going public soon.)*
-- **[Prisma Chat](https://github.com/prisma-devlab/prisma-chat):** an agentic support system with bot orchestration, AI-to-human handoff and voice calls, on an MQTT backbone.
+- **Prisma Chat:** an agentic support system with bot orchestration, AI-to-human handoff and voice calls, on an MQTT backbone.
 
 ### Tech stack
 
@@ -48,7 +48,7 @@ AI is a tool I add on top of solid full-stack engineering, not a replacement for
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Prisma Chat](https://github.com/prisma-devlab/prisma-chat) | Agentic support chat with AI-to-human handoff and voice | Go, Next.js, MQTT, Docker |
+| Prisma Chat | Agentic support chat with AI-to-human handoff and voice | Go, Next.js, MQTT, Docker |
 | [CLL](https://github.com/0xStackRover/cll) | Write-once library: Rust core with FFI bindings for Go, Java, Node.js and Deno | Rust, Go, Node.js |
 | [Hotion](https://github.com/0xStackRover/hotion) | Notion-style notes app with real-time collaboration and publishing | TypeScript, Next.js, Convex |
 | [ORE](https://github.com/0xStackRover/ORE) | OpenGL rendering engine with PBR, SSAO and shadow mapping | C++, OpenGL |

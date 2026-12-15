@@ -18,6 +18,7 @@ jobs:
           GH_USERNAME: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MAX_LINES: '6'
+          GITHUB_REPOSITORY_ID: ${{ github.repository_id }}
         run: python3 .github/scripts/recent_activity.py
       - name: Commit if changed
         run: |

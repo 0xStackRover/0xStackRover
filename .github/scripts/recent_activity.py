@@ -31,16 +31,23 @@ def line(e):
         verb = "Merged" if p.get("action") == "closed" and pr.get("merged") else p.get("action", "").capitalize()
         if verb not in ("Opened", "Merged", "Closed"):
             return None
-        return f"🔀 {verb} PR [#{pr.get('number')}]({pr.get('html_url')}) in {repo_link(e)}"
+        n = pr.get("number") or p.get("number")
+        key = ("pr", e["repo"]["name"], n)
+        if key in seen_keys:
+            return None  # show only the latest state of each PR
+        seen_keys.add(key)
+        return f"🔀 {verb} PR [#{n}](https://github.com/{e['repo']['name']}/pull/{n}) in {repo_link(e)}"
     if t == "IssuesEvent" and p.get("action") in ("opened", "closed"):
         i = p["issue"]
-        return f"📌 {p['action'].capitalize()} issue [#{i['number']}]({i['html_url']}) in {repo_link(e)}"
+        return f"📌 {p['action'].capitalize()} issue [#{i['number']}](https://github.com/{e['repo']['name']}/issues/{i['number']}) in {repo_link(e)}"
     if t == "IssueCommentEvent" and p.get("action") == "created":
         i = p["issue"]
-        return f"💬 Commented on [#{i['number']}]({p['comment']['html_url']}) in {repo_link(e)}"
+        url = p.get("comment", {}).get("html_url") or f"https://github.com/{e['repo']['name']}/issues/{i['number']}"
+        return f"💬 Commented on [#{i['number']}]({url}) in {repo_link(e)}"
     if t == "ReleaseEvent" and p.get("action") == "published":
         r = p["release"]
-        return f"🚀 Released [{r.get('tag_name')}]({r['html_url']}) in {repo_link(e)}"
+        tag = r.get("tag_name")
+        return f"🚀 Released [{tag}](https://github.com/{e['repo']['name']}/releases/tag/{tag}) in {repo_link(e)}"
     if t == "CreateEvent" and p.get("ref_type") == "repository":
         return f"✨ Created {repo_link(e)}"
     if t == "WatchEvent":
@@ -48,10 +55,11 @@ def line(e):
     return None
 
 
-lines, seen = [], set()
+SELF_ID = os.environ.get("GITHUB_REPOSITORY_ID", "")
+lines, seen, seen_keys = [], set(), set()
 for e in events:
-    if e["repo"]["name"].lower() == f"{USER}/{USER}".lower():
-        continue  # skip the bot's own README commits
+    if str(e["repo"].get("id")) == SELF_ID or e["repo"]["name"].lower() == f"{USER}/{USER}".lower():
+        continue  # skip this profile repo's own activity (survives renames)
     text = line(e)
     if text and text not in seen:
         seen.add(text)

@@ -2,7 +2,7 @@
 
 # Hi, I'm Harshit Bargujar
 
-**Senior full-stack engineer at Rapido. I build products end to end, and the AI tooling that helps engineering teams ship them faster.**
+**Senior full-stack engineer. I build products end to end, and these days I build with AI: agent skills, autopilots and developer tooling.**
 
 <a href="https://harshitbargujar.in"><img src="https://img.shields.io/badge/Open_to_work-Senior_full--stack_roles-2ea44f?style=for-the-badge" alt="Open to work" /></a>
 
@@ -18,13 +18,13 @@
 
 I'm a full-stack engineer based in Bangalore. Since 2022 I've owned systems at [Rapido](https://rapido.bike) end to end: Go services and event pipelines on the backend, and the web and mobile clients that sit on top of them.
 
-Today I'm also on Rapido's **core team that uses AI to change how we build software**. I write agent skills, build autopilots that take routine work off engineers' plates, and build the tools and harnesses that let coding agents work reliably across the SDLC.
+Lately most of my time goes into **AI for software development**: writing agent skills, building autopilots, and making tools that help coding agents fit into how teams actually ship.
 
-AI is a tool I add on top of solid full-stack engineering, not a replacement for it. I still own the architecture, the reviews and what runs in production.
+AI is a tool I add on top of solid full-stack engineering, not a replacement for it.
 
 ### What I'm working on now
 
-- **AI in the SDLC at Rapido:** agent skills, autopilots and developer tooling that make everyday engineering work faster, from first commit to production.
+- **AI for the SDLC:** agent skills, autopilots and developer tooling.
 - **ACP:** my own local control plane for coding agents, written in Go. It routes tasks between Claude and Gemini, records every run in a SQLite ledger, runs workers in tmux, ships a terminal UI, and installs the hooks and skills agents need. *(Going public soon.)*
 - **[Prisma Chat](https://github.com/prisma-devlab/prisma-chat):** an agentic support system with bot orchestration, AI-to-human handoff and voice calls, on an MQTT backbone.
 
@@ -37,12 +37,6 @@ AI is a tool I add on top of solid full-stack engineering, not a replacement for
 | JSON to Protobuf migration on Google Cloud Pub/Sub for a million captains | **82.5% lower** messaging cost |
 | Automated city launch platform | City launch timelines **~78.6% shorter** |
 | Geo-layer generating 1M+ pickup hotspots | **15% better** pickup precision |
-
-### How I use AI
-
-- **Skills and harnesses:** I write reusable agent skills and build the harnesses around coding agents (routing, guardrails, logging) so their output is reviewable and repeatable.
-- **Autopilots:** I turn repeated engineering chores into agent-driven workflows that hand back a pull request, not a chat transcript.
-- **Daily tools:** Claude Code, Gemini CLI, MCP servers and agent skills, used alongside the same review and testing bar as any other code.
 
 ### Tech stack
 

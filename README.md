@@ -64,10 +64,7 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 
 <p align="center">
   <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
-  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=0xStackRover&hide_border=true&theme=transparent" alt="Contribution streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=0xStackRover&hide_border=true&theme=transparent" alt="Contribution streak" />
 </p>
 
 ---

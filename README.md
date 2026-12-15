@@ -7,7 +7,7 @@
 <a href="https://harshitbargujar.in"><img src="https://img.shields.io/badge/Open_to_work-Senior_full--stack_roles-2ea44f?style=for-the-badge" alt="Open to work" /></a>
 
 <a href="https://harshitbargujar.in"><img src="https://img.shields.io/badge/Website-harshitbargujar.in-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://www.linkedin.com/in/harshitbargujar/"><img src="https://img.shields.io/badge/LinkedIn-harshitbargujar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/harshitbargujar/"><img src="https://img.shields.io/badge/LinkedIn-harshitbargujar-0A66C2?style=flat-square" alt="LinkedIn" /></a>
 <a href="mailto:harshitbargujar.dev@gmail.com"><img src="https://img.shields.io/badge/Email-harshitbargujar.dev%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
@@ -62,11 +62,11 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 <!--END_SECTION:activity-->
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=0xStackRover&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=0xStackRover&hide_border=true&theme=transparent" alt="Contribution streak" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xStackRover&hide_border=true&theme=github-compact&area=true" alt="Contribution graph" />
+  <img src="https://streak-stats.demolab.com?user=0xStackRover&hide_border=true&theme=transparent" alt="Contribution streak" />
 </p>
 
 ---

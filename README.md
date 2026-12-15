@@ -25,7 +25,7 @@ AI is a tool I add on top of solid full-stack engineering, not a replacement for
 ### What I'm working on now
 
 - **AI for the SDLC:** agent skills, autopilots and developer tooling.
-- **[Agent Control Plane](https://github.com/0xStackRover/agent-control-plane):** my own local control plane for coding agents, written in Go (the `acp` command). It routes tasks between Claude, Gemini, Cursor and Codex, records every run in a SQLite ledger, runs workers in tmux, ships a terminal UI, and installs the hooks and skills agents need.
+- **[Agent Control Plane](https://github.com/krafterlabs/agent-control-plane):** my own local control plane for coding agents, written in Go (the `acp` command). It routes tasks between Claude, Gemini, Cursor and Codex, records every run in a SQLite ledger, runs workers in tmux, ships a terminal UI, and installs the hooks and skills agents need.
 - **Prisma Chat:** an agentic support system with bot orchestration, AI-to-human handoff and voice calls, on an MQTT backbone.
 
 ### Tech stack
@@ -48,7 +48,7 @@ AI is a tool I add on top of solid full-stack engineering, not a replacement for
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Agent Control Plane](https://github.com/0xStackRover/agent-control-plane) | Local control plane for coding agents: routes tasks between Claude, Gemini, Cursor and Codex, with a run ledger and terminal UI | Go, SQLite, tmux |
+| [Agent Control Plane](https://github.com/krafterlabs/agent-control-plane) | Local control plane for coding agents: routes tasks between Claude, Gemini, Cursor and Codex, with a run ledger and terminal UI | Go, SQLite, tmux |
 | Prisma Chat | Agentic support chat with AI-to-human handoff and voice | Go, Next.js, MQTT, Docker |
 | [CLL](https://github.com/0xStackRover/cll) | Write-once library: Rust core with FFI bindings for Go, Java, Node.js and Deno | Rust, Go, Node.js |
 | [Hotion](https://github.com/0xStackRover/hotion) | Notion-style notes app with real-time collaboration and publishing | TypeScript, Next.js, Convex |

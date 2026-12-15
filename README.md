@@ -2,7 +2,7 @@
 
 # Hi, I'm Harshit Bargujar
 
-**Senior full-stack engineer. I build products end to end, and these days I build with AI: agent skills, autopilots and developer tooling.**
+**Senior full-stack engineer at Rapido. I build products end to end, and these days I build with AI: agent skills, autopilots and developer tooling.**
 
 <a href="https://harshitbargujar.in"><img src="https://img.shields.io/badge/Open_to_work-Senior_full--stack_roles-2ea44f?style=for-the-badge" alt="Open to work" /></a>
 
@@ -16,7 +16,7 @@
 
 ### About me
 
-I'm a full-stack engineer based in Bangalore. Since 2022 I've owned systems at [Rapido](https://rapido.bike) end to end: Go services and event pipelines on the backend, and the web and mobile clients that sit on top of them.
+I'm a senior full-stack engineer at [Rapido](https://rapido.bike), based in Bangalore. I work across the whole stack, from Go services and event-driven backends to web and mobile clients.
 
 Lately most of my time goes into **AI for software development**: writing agent skills, building autopilots, and making tools that help coding agents fit into how teams actually ship.
 
@@ -27,16 +27,6 @@ AI is a tool I add on top of solid full-stack engineering, not a replacement for
 - **AI for the SDLC:** agent skills, autopilots and developer tooling.
 - **ACP:** my own local control plane for coding agents, written in Go. It routes tasks between Claude and Gemini, records every run in a SQLite ledger, runs workers in tmux, ships a terminal UI, and installs the hooks and skills agents need. *(Going public soon.)*
 - **[Prisma Chat](https://github.com/prisma-devlab/prisma-chat):** an agentic support system with bot orchestration, AI-to-human handoff and voice calls, on an MQTT backbone.
-
-### Impact at Rapido
-
-| What I built | Result |
-| --- | --- |
-| In-house customer support chat, built from scratch and shipped to every customer | Replaced the vendor stack, **~90% lower** support tooling cost |
-| Server-driven UI for mobile, both client libraries and backend | Product teams change app screens **without an app-store release** |
-| JSON to Protobuf migration on Google Cloud Pub/Sub for a million captains | **82.5% lower** messaging cost |
-| Automated city launch platform | City launch timelines **~78.6% shorter** |
-| Geo-layer generating 1M+ pickup hotspots | **15% better** pickup precision |
 
 ### Tech stack
 

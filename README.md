@@ -59,6 +59,11 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
+1. 🔀 Merged PR [#2](None) in [0xStackRover/harshit2608](https://github.com/0xStackRover/harshit2608)
+2. 🔀 Opened PR [#2](None) in [0xStackRover/harshit2608](https://github.com/0xStackRover/harshit2608)
+3. 🔀 Merged PR [#1](None) in [0xStackRover/harshit2608](https://github.com/0xStackRover/harshit2608)
+4. 🔀 Opened PR [#1](None) in [0xStackRover/harshit2608](https://github.com/0xStackRover/harshit2608)
+5. ⬆️ Pushed 1 commit to [0xStackRover/neetcode-submissions](https://github.com/0xStackRover/neetcode-submissions)
 <!--END_SECTION:activity-->
 
 <p align="center">

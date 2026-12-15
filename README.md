@@ -1,62 +1,80 @@
-# Harshit Bargujar
-
 <div align="center">
-  <h3>Full-stack developer • Creator • Problem solver</h3>
-  
-  <a href="https://www.linkedin.com/in/harshitbargujar/">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/harshit2608">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://discord.gg/ZJDqhYDu">
-    <img src="https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://leetcode.com/harshit2608/">
-    <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" />
-  </a>
+
+# Hi, I'm Harshit Bargujar
+
+**Senior full-stack engineer at Rapido. I build products end to end, and these days I build with AI: agent skills, autopilots and developer tooling.**
+
+<a href="https://harshitbargujar.in"><img src="https://img.shields.io/badge/Open_to_work-Senior_full--stack_roles-2ea44f?style=for-the-badge" alt="Open to work" /></a>
+
+<a href="https://harshitbargujar.in"><img src="https://img.shields.io/badge/Website-harshitbargujar.in-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://www.linkedin.com/in/harshitbargujar/"><img src="https://img.shields.io/badge/LinkedIn-harshitbargujar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:harshitbargujar.dev@gmail.com"><img src="https://img.shields.io/badge/Email-harshitbargujar.dev%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+
 </div>
 
 ---
 
-## Hello there 👋
+### About me
 
-I'm a self-taught programmer and full-stack developer passionate about creating innovative solutions. I thrive on building applications that solve real-world problems and enjoy exploring new technologies along the way.
+I'm a senior full-stack engineer at [Rapido](https://rapido.bike), based in Bangalore. I work across the whole stack, from Go services and event-driven backends to web and mobile clients.
 
-### What I do
+Lately most of my time goes into **AI for software development**: writing agent skills, building autopilots, and making tools that help coding agents fit into how teams actually ship.
 
-- **Web Development** - Frontend and backend applications with modern tech stacks
-- **Graphics Programming** - Exploring the visual side of software development
-- **Open Source** - Contributing to and maintaining open source projects
+AI is a tool I add on top of solid full-stack engineering, not a replacement for it.
+
+### What I'm working on now
+
+- **AI for the SDLC:** agent skills, autopilots and developer tooling.
+- **ACP:** my own local control plane for coding agents, written in Go. It routes tasks between Claude and Gemini, records every run in a SQLite ledger, runs workers in tmux, ships a terminal UI, and installs the hooks and skills agents need. *(Going public soon.)*
+- **[Prisma Chat](https://github.com/prisma-devlab/prisma-chat):** an agentic support system with bot orchestration, AI-to-human handoff and voice calls, on an MQTT backbone.
+
+### Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,ts,js,react,nextjs,nodejs,tailwind,cpp,rust&perline=9" alt="Languages and frameworks" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,kafka,redis,mongodb,gcp,grafana,git,linux&perline=9" alt="Infrastructure and data" />
+</p>
+
+<a href="https://docs.anthropic.com/en/docs/claude-code"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" /></a>
+<a href="https://github.com/google-gemini/gemini-cli"><img src="https://img.shields.io/badge/Gemini_CLI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini CLI" /></a>
+<a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-3C3C3C?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" /></a>
+<img src="https://img.shields.io/badge/Agent_skills-555555?style=flat-square" alt="Agent skills" />
+<img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+<img src="https://img.shields.io/badge/Google_Pub%2FSub-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Pub/Sub" />
+
+### Selected projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Prisma Chat](https://github.com/prisma-devlab/prisma-chat) | Agentic support chat with AI-to-human handoff and voice | Go, Next.js, MQTT, Docker |
+| [CLL](https://github.com/0xStackRover/cll) | Write-once library: Rust core with FFI bindings for Go, Java, Node.js and Deno | Rust, Go, Node.js |
+| [Hotion](https://github.com/0xStackRover/hotion) | Notion-style notes app with real-time collaboration and publishing | TypeScript, Next.js, Convex |
+| [ORE](https://github.com/0xStackRover/ORE) | OpenGL rendering engine with PBR, SSAO and shadow mapping | C++, OpenGL |
+| [Stupefy](https://github.com/org-Stupefy/Game-Engine) | 2D game engine with an entity-component system | C++, OpenGL |
+
+More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
+
+### Latest activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=0xStackRover&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=0xStackRover&hide_border=true&theme=transparent" alt="Contribution streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xStackRover&hide_border=true&theme=github-compact&area=true" alt="Contribution graph" />
+</p>
 
 ---
 
-## Featured Projects
-
 <div align="center">
-  <a href="https://github.com/org-Stupefy/Victoria">
-    <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=org-Stupefy&repo=Victoria&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false" alt="Victoria" />
-  </a>
-  <a href="https://github.com/org-Stupefy/BoostRocket">
-    <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=org-Stupefy&repo=BoostRocket&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false" alt="BoostRocket" />
-  </a>
-</div>
 
-<div align="center">
-  <a href="https://github.com/harshit2608/ORE">
-    <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=harshit2608&repo=ORE&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false" alt="ORE" />
-  </a>
-  <a href="https://github.com/harshit2608/Trigger">
-    <img src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=harshit2608&repo=Trigger&theme=react&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide_border=true&show_icons=false" alt="Trigger" />
-  </a>
-</div>
+**I'm open to senior full-stack and product engineering roles, especially on teams that are putting AI to work in how they build software.**
 
-<div align="center">
-  <a href="https://github.com/harshit2608?tab=repositories">
-    <img src="https://img.shields.io/badge/-More_Projects-2962FF?style=for-the-badge&logo=github&logoColor=white" alt="More Projects" />
-  </a>
-</div>
+[harshitbargujar.in](https://harshitbargujar.in) · [LinkedIn](https://www.linkedin.com/in/harshitbargujar/) · [harshitbargujar.dev@gmail.com](mailto:harshitbargujar.dev@gmail.com)
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=harshit2608&color=F85D7F&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </div>

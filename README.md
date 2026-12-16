@@ -60,7 +60,12 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed 1 commit to [0xStackRover/neetcode-submissions](https://github.com/0xStackRover/neetcode-submissions)
+1. ⬆️ Pushed 1 commit to [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+2. 🔀 Opened PR [#7](https://github.com/krafterlabs/agent-control-plane/pull/7) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+3. 🔀 Opened PR [#6](https://github.com/krafterlabs/agent-control-plane/pull/6) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+4. 🔀 Merged PR [#5](https://github.com/krafterlabs/agent-control-plane/pull/5) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+5. 🔀 Merged PR [#4](https://github.com/krafterlabs/agent-control-plane/pull/4) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+6. 🔀 Closed PR [#1](https://github.com/krafterlabs/agent-control-plane/pull/1) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
 <!--END_SECTION:activity-->
 
 <p align="center">

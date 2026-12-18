@@ -60,12 +60,12 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Opened PR [#42](https://github.com/krafterlabs/agent-control-plane/pull/42) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-2. 🔀 Opened PR [#41](https://github.com/krafterlabs/agent-control-plane/pull/41) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-3. 🔀 Opened PR [#40](https://github.com/krafterlabs/agent-control-plane/pull/40) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-4. 🔀 Opened PR [#39](https://github.com/krafterlabs/agent-control-plane/pull/39) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-5. 🔀 Opened PR [#38](https://github.com/krafterlabs/agent-control-plane/pull/38) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-6. 🔀 Opened PR [#37](https://github.com/krafterlabs/agent-control-plane/pull/37) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+1. 🔀 Merged PR [#1](https://github.com/krafterlabs/skills/pull/1) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
+2. 🔀 Merged PR [#2](https://github.com/krafterlabs/skills/pull/2) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
+3. 🔀 Merged PR [#55](https://github.com/krafterlabs/agent-control-plane/pull/55) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+4. 🔀 Merged PR [#54](https://github.com/krafterlabs/agent-control-plane/pull/54) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+5. 🔀 Merged PR [#53](https://github.com/krafterlabs/agent-control-plane/pull/53) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+6. 🔀 Closed PR [#51](https://github.com/krafterlabs/agent-control-plane/pull/51) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
 <!--END_SECTION:activity-->
 
 <p align="center">

@@ -60,12 +60,12 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR [#1](https://github.com/krafterlabs/skills/pull/1) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
-2. 🔀 Merged PR [#2](https://github.com/krafterlabs/skills/pull/2) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
-3. 🔀 Merged PR [#55](https://github.com/krafterlabs/agent-control-plane/pull/55) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-4. 🔀 Merged PR [#54](https://github.com/krafterlabs/agent-control-plane/pull/54) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-5. 🔀 Merged PR [#53](https://github.com/krafterlabs/agent-control-plane/pull/53) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-6. 🔀 Closed PR [#51](https://github.com/krafterlabs/agent-control-plane/pull/51) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+1. 🔀 Merged PR [#9](https://github.com/krafterlabs/skills/pull/9) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
+2. 🔀 Merged PR [#63](https://github.com/krafterlabs/agent-control-plane/pull/63) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+3. 🔀 Merged PR [#10](https://github.com/krafterlabs/skills/pull/10) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
+4. 🔀 Merged PR [#62](https://github.com/krafterlabs/agent-control-plane/pull/62) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+5. 🔀 Merged PR [#6](https://github.com/krafterlabs/skills/pull/6) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
+6. 🔀 Merged PR [#7](https://github.com/krafterlabs/skills/pull/7) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
 <!--END_SECTION:activity-->
 
 <p align="center">

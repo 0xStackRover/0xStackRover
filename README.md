@@ -60,12 +60,8 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed 1 commit to [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-2. ⬆️ Pushed 1 commit to [krafterlabs/skills](https://github.com/krafterlabs/skills)
-3. 🔀 Merged PR [#68](https://github.com/krafterlabs/agent-control-plane/pull/68) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-4. 🔀 Merged PR [#11](https://github.com/krafterlabs/skills/pull/11) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
-5. 🔀 Merged PR [#67](https://github.com/krafterlabs/agent-control-plane/pull/67) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-6. 🔀 Merged PR [#66](https://github.com/krafterlabs/agent-control-plane/pull/66) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+1. ⬆️ Pushed 1 commit to [krafterlabs/skills](https://github.com/krafterlabs/skills)
+2. ⬆️ Pushed 1 commit to [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
 <!--END_SECTION:activity-->
 
 <p align="center">

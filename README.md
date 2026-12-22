@@ -60,12 +60,12 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR [#89](https://github.com/krafterlabs/agent-control-plane/pull/89) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-2. 🔀 Merged PR [#88](https://github.com/krafterlabs/agent-control-plane/pull/88) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-3. 🔀 Merged PR [#87](https://github.com/krafterlabs/agent-control-plane/pull/87) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-4. 🔀 Merged PR [#86](https://github.com/krafterlabs/agent-control-plane/pull/86) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-5. 🔀 Merged PR [#85](https://github.com/krafterlabs/agent-control-plane/pull/85) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-6. ⬆️ Pushed 1 commit to [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+1. 🔀 Opened PR [#104](https://github.com/krafterlabs/agent-control-plane/pull/104) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+2. 🔀 Merged PR [#103](https://github.com/krafterlabs/agent-control-plane/pull/103) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+3. 🔀 Merged PR [#39](https://github.com/krafterlabs/skills/pull/39) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
+4. 🔀 Merged PR [#102](https://github.com/krafterlabs/agent-control-plane/pull/102) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+5. 💬 Commented on [#102](https://github.com/krafterlabs/agent-control-plane/pull/102#issuecomment-7951130772) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+6. 🔀 Merged PR [#38](https://github.com/krafterlabs/skills/pull/38) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
 <!--END_SECTION:activity-->
 
 <p align="center">

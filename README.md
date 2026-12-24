@@ -58,12 +58,12 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed 1 commit to [krafterlabs/homebrew-tap](https://github.com/krafterlabs/homebrew-tap)
-2. 🔀 Merged PR [#121](https://github.com/krafterlabs/agent-control-plane/pull/121) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-3. 🔀 Merged PR [#120](https://github.com/krafterlabs/agent-control-plane/pull/120) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-4. 🔀 Merged PR [#111](https://github.com/krafterlabs/agent-control-plane/pull/111) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-5. 🔀 Opened PR [#12](https://github.com/krafterlabs/community/pull/12) in [krafterlabs/community](https://github.com/krafterlabs/community)
-6. 🔀 Merged PR [#119](https://github.com/krafterlabs/agent-control-plane/pull/119) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+1. 🔀 Opened PR [#124](https://github.com/krafterlabs/agent-control-plane/pull/124) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+2. 🔀 Merged PR [#123](https://github.com/krafterlabs/agent-control-plane/pull/123) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+3. 🔀 Merged PR [#122](https://github.com/krafterlabs/agent-control-plane/pull/122) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+4. ⬆️ Pushed 1 commit to [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+5. ⬆️ Pushed 1 commit to [krafterlabs/homebrew-tap](https://github.com/krafterlabs/homebrew-tap)
+6. ⬆️ Pushed 1 commit to [krafterlabs/.github](https://github.com/krafterlabs/.github)
 <!--END_SECTION:activity-->
 
 <p align="center">

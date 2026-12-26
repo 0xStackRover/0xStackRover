@@ -58,12 +58,12 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed 1 commit to [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-2. 🔀 Merged PR [#36](https://github.com/krafterlabs/game-gully-getaway/pull/36) in [krafterlabs/game-gully-getaway](https://github.com/krafterlabs/game-gully-getaway)
-3. ⬆️ Pushed 1 commit to [0xStackRover/hrcpp](https://github.com/0xStackRover/hrcpp)
+1. 🔀 Closed PR [#51](https://github.com/krafterlabs/skills/pull/51) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
+2. 🔀 Merged PR [#52](https://github.com/krafterlabs/skills/pull/52) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
+3. 🔀 Merged PR [#13](https://github.com/0xStackRover/hrcpp/pull/13) in [0xStackRover/hrcpp](https://github.com/0xStackRover/hrcpp)
 4. ⬆️ Pushed 1 commit to [krafterlabs/game-gully-getaway](https://github.com/krafterlabs/game-gully-getaway)
-5. 🔀 Merged PR [#35](https://github.com/krafterlabs/game-gully-getaway/pull/35) in [krafterlabs/game-gully-getaway](https://github.com/krafterlabs/game-gully-getaway)
-6. 📌 Closed issue [#34](https://github.com/krafterlabs/game-gully-getaway/issues/34) in [krafterlabs/game-gully-getaway](https://github.com/krafterlabs/game-gully-getaway)
+5. ⬆️ Pushed 1 commit to [0xStackRover/hrcpp](https://github.com/0xStackRover/hrcpp)
+6. 🔀 Merged PR [#44](https://github.com/krafterlabs/game-gully-getaway/pull/44) in [krafterlabs/game-gully-getaway](https://github.com/krafterlabs/game-gully-getaway)
 <!--END_SECTION:activity-->
 
 <p align="center">

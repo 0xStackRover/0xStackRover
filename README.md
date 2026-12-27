@@ -58,12 +58,12 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Opened PR [#27](https://github.com/krafterlabs/homebrew-tap/pull/27) in [krafterlabs/homebrew-tap](https://github.com/krafterlabs/homebrew-tap)
-2. 🔀 Opened PR [#160](https://github.com/krafterlabs/agent-control-plane/pull/160) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-3. 🔀 Merged PR [#26](https://github.com/krafterlabs/homebrew-tap/pull/26) in [krafterlabs/homebrew-tap](https://github.com/krafterlabs/homebrew-tap)
-4. 🔀 Merged PR [#158](https://github.com/krafterlabs/agent-control-plane/pull/158) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
-5. 🔀 Merged PR [#11](https://github.com/krafterlabs/.github/pull/11) in [krafterlabs/.github](https://github.com/krafterlabs/.github)
-6. ⬆️ Pushed 1 commit to [krafterlabs/game-gully-getaway](https://github.com/krafterlabs/game-gully-getaway)
+1. 🔀 Merged PR [#162](https://github.com/krafterlabs/agent-control-plane/pull/162) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+2. 🔀 Merged PR [#12](https://github.com/krafterlabs/community/pull/12) in [krafterlabs/community](https://github.com/krafterlabs/community)
+3. 🔀 Closed PR [#12](https://github.com/krafterlabs/.github/pull/12) in [krafterlabs/.github](https://github.com/krafterlabs/.github)
+4. 🔀 Opened PR [#13](https://github.com/krafterlabs/.github/pull/13) in [krafterlabs/.github](https://github.com/krafterlabs/.github)
+5. 🔀 Merged PR [#161](https://github.com/krafterlabs/agent-control-plane/pull/161) in [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+6. 🔀 Merged PR [#46](https://github.com/krafterlabs/skills/pull/46) in [krafterlabs/skills](https://github.com/krafterlabs/skills)
 <!--END_SECTION:activity-->
 
 <p align="center">

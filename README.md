@@ -60,10 +60,10 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 <!--START_SECTION:activity-->
 1. ⬆️ Pushed 1 commit to [krafterlabs/.github](https://github.com/krafterlabs/.github)
 2. ⬆️ Pushed 1 commit to [krafterlabs/community](https://github.com/krafterlabs/community)
-3. ⬆️ Pushed 1 commit to [krafterlabs/skills](https://github.com/krafterlabs/skills)
-4. 🔀 Merged PR [#23](https://github.com/krafterlabs/black-frost/pull/23) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
-5. 🔀 Merged PR [#53](https://github.com/krafterlabs/game-gully-getaway/pull/53) in [krafterlabs/game-gully-getaway](https://github.com/krafterlabs/game-gully-getaway)
-6. 📌 Closed issue [#52](https://github.com/krafterlabs/game-gully-getaway/issues/52) in [krafterlabs/game-gully-getaway](https://github.com/krafterlabs/game-gully-getaway)
+3. ⬆️ Pushed 1 commit to [krafterlabs/game-gully-getaway](https://github.com/krafterlabs/game-gully-getaway)
+4. ⬆️ Pushed 1 commit to [krafterlabs/agent-control-plane](https://github.com/krafterlabs/agent-control-plane)
+5. ⬆️ Pushed 1 commit to [krafterlabs/skills](https://github.com/krafterlabs/skills)
+6. 🔀 Merged PR [#23](https://github.com/krafterlabs/black-frost/pull/23) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
 <!--END_SECTION:activity-->
 
 <p align="center">

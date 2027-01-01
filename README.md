@@ -58,12 +58,12 @@ More on my website: **[harshitbargujar.in](https://harshitbargujar.in)**
 ### Latest activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Opened PR [#154](https://github.com/krafterlabs/black-frost/pull/154) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
-2. 🔀 Opened PR [#153](https://github.com/krafterlabs/black-frost/pull/153) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
-3. ⬆️ Pushed 1 commit to [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
-4. 🔀 Opened PR [#152](https://github.com/krafterlabs/black-frost/pull/152) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
-5. 🔀 Merged PR [#150](https://github.com/krafterlabs/black-frost/pull/150) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
-6. 🔀 Merged PR [#151](https://github.com/krafterlabs/black-frost/pull/151) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
+1. ⬆️ Pushed 1 commit to [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
+2. 🔀 Opened PR [#155](https://github.com/krafterlabs/black-frost/pull/155) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
+3. 🔀 Opened PR [#154](https://github.com/krafterlabs/black-frost/pull/154) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
+4. 🔀 Opened PR [#153](https://github.com/krafterlabs/black-frost/pull/153) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
+5. 🔀 Opened PR [#152](https://github.com/krafterlabs/black-frost/pull/152) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
+6. 🔀 Merged PR [#150](https://github.com/krafterlabs/black-frost/pull/150) in [krafterlabs/black-frost](https://github.com/krafterlabs/black-frost)
 <!--END_SECTION:activity-->
 
 <p align="center">
